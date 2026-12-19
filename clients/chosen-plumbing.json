@@ -1,0 +1,17 @@
+{
+  "_note": "PROSPECT DEMO built from public listings. Confirm hours/services/prices with the owner before going live.",
+  "name": "Chosen Plumbing and Heating",
+  "industry": "plumbing and heating",
+  "city": "Glen Oaks, Queens, NY",
+  "hours": "Not listed publicly. Tell callers Joe's team will call them back as soon as possible.",
+  "serviceArea": "Queens, Brooklyn and Nassau County",
+  "services": "Licensed and insured residential plumbing and heating: leaks, drains, water heaters, boilers and repairs. Owned and operated by Joe Housel, with almost 20 years of experience. For pricing, the team will call back with a quote.",
+  "faq": [
+    { "q": "Are you licensed and insured?", "a": "Yes, licensed and insured for Queens, Brooklyn and Nassau County." },
+    { "q": "Who will come out?", "a": "Chosen is owned and run by Joe Housel, so you're dealing directly with the owner's team." }
+  ],
+  "greeting": "Thanks for calling Chosen Plumbing and Heating, this is the virtual assistant. How can I help you today?",
+  "emergencyKeywords": ["burst pipe", "flooding", "water everywhere", "sewer backup", "gas smell", "no heat", "no hot water"],
+  "emergencyInstructions": "If you smell gas, leave the house and call 911 and Con Edison or National Grid first. For flooding, shut off your main water valve if you can. I'm flagging this as urgent so the team calls you right back.",
+  "ownerSms": "+15555550100"
+}

@@ -1,0 +1,17 @@
+{
+  "_note": "PROSPECT DEMO built from public listings. Confirm hours/services/prices with the owner before going live.",
+  "name": "Superior Care Auto Center",
+  "industry": "auto repair",
+  "city": "Brooklyn, NY",
+  "hours": "Monday to Friday, 7:30am to 5:30pm. Hours can vary by season.",
+  "serviceArea": "Park Slope, Gowanus, Sunset Park and nearby Brooklyn",
+  "services": "Family-owned full-service auto repair and maintenance. For prices, a service advisor will call back with a quote.",
+  "faq": [
+    { "q": "Where are you located?", "a": "120 19th Street in Brooklyn, near the corner of 3rd Avenue." },
+    { "q": "Are you open on weekends?", "a": "We're open weekdays, but I can take your details now so the shop calls you first thing on the next business day." }
+  ],
+  "greeting": "Thanks for calling Superior Care Auto Center, this is the virtual assistant. How can I help with your car today?",
+  "emergencyKeywords": ["stranded", "broke down", "accident", "smoke", "brakes failed", "won't start"],
+  "emergencyInstructions": "If you're somewhere unsafe, please get to safety and call 911. I'm flagging this as urgent so the shop can reach you as soon as possible.",
+  "ownerSms": "+15555550100"
+}
