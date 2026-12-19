@@ -1,0 +1,17 @@
+{
+  "_note": "PROSPECT DEMO built from public listings. Confirm hours/services/prices with the owner before going live.",
+  "name": "C and C Plumbing",
+  "industry": "plumbing",
+  "city": "Kensington, MD",
+  "hours": "Office hours Monday to Friday, 8am to 4pm. Emergency service available.",
+  "serviceArea": "Kensington, Bethesda and the greater Washington DC metro area",
+  "services": "Family-owned, licensed and bonded residential and commercial plumbing, including emergency repairs. For pricing, the team will call back with a quote.",
+  "faq": [
+    { "q": "Are you licensed?", "a": "Yes, we're licensed and bonded." },
+    { "q": "Do you handle emergencies?", "a": "Yes. Tell me what's happening and I'll flag it as urgent for the plumber." }
+  ],
+  "greeting": "Thanks for calling C and C Plumbing, this is the virtual assistant. How can I help you today?",
+  "emergencyKeywords": ["burst pipe", "flooding", "water everywhere", "sewer backup", "gas smell", "no water"],
+  "emergencyInstructions": "If you smell gas, leave the house and call 911 first. For flooding, shut off your main water valve if you can. I'm flagging this as urgent so a plumber calls you right back.",
+  "ownerSms": "+15555550100"
+}

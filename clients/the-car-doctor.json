@@ -1,0 +1,18 @@
+{
+  "_note": "PROSPECT DEMO built from public listings. Confirm hours/services with the owner before going live.",
+  "name": "The Car Doctor",
+  "industry": "auto repair",
+  "city": "Falls Church, VA",
+  "hours": "Monday to Thursday, 8am to 5pm. Closed Friday through Sunday.",
+  "serviceArea": "Falls Church, Merrifield, Vienna, Annandale and nearby Northern Virginia",
+  "services": "Full-service repair and maintenance for all makes and models. The shop started in 1978 as a Honda specialist. For prices, a service advisor will call back with a quote.",
+  "faq": [
+    { "q": "Where are you located?", "a": "7714 Lee Highway in Falls Church." },
+    { "q": "Do you work on my car?", "a": "We service all makes and models, and we've specialized in Honda since 1978." },
+    { "q": "Are you open Friday?", "a": "We're closed Fridays and weekends, but I can take your details now so we call you first thing Monday." }
+  ],
+  "greeting": "Thanks for calling The Car Doctor, this is the virtual assistant. How can I help with your car today?",
+  "emergencyKeywords": ["stranded", "broke down", "accident", "smoke", "brakes failed", "won't start"],
+  "emergencyInstructions": "If you're somewhere unsafe, please get to safety and call 911. I'm flagging this as urgent so the shop can reach you as soon as possible.",
+  "ownerSms": "+15555550100"
+}

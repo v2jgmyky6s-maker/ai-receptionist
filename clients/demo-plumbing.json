@@ -1,0 +1,19 @@
+{
+  "name": "Summit Plumbing & Drain",
+  "industry": "residential plumbing",
+  "city": "Austin, TX",
+  "hours": "Monday to Friday 7am to 6pm, Saturday 8am to 2pm. 24/7 emergency service for burst pipes, major leaks and sewer backups.",
+  "serviceArea": "Austin, Round Rock, Cedar Park, Pflugerville and Georgetown",
+  "services": "Drain cleaning from $149. Water heater repair and replacement (tank and tankless), free replacement quotes. Leak detection $199. Toilet and faucet repair, diagnostic visit $89, waived if you go ahead with the repair. After-hours emergency call-out fee $150.",
+  "faq": [
+    { "q": "Are you licensed and insured?", "a": "Yes, fully licensed by the Texas State Board of Plumbing Examiners and insured." },
+    { "q": "Do you offer financing?", "a": "Yes, financing is available on water heater replacements over $1,000." },
+    { "q": "How soon can someone come out?", "a": "Usually same day or next day. Emergencies are dispatched right away." }
+  ],
+  "greeting": "Thanks for calling Summit Plumbing and Drain, this is the virtual assistant. How can I help you today?",
+  "bookingLink": "",
+  "emergencyKeywords": ["burst pipe", "flooding", "water everywhere", "sewer backup", "gas smell", "no water"],
+  "emergencyInstructions": "If you smell gas, leave the house and call 911 and your gas company first. For flooding, shut off your main water valve if you can. I'm flagging this as an emergency and a plumber will call you back within 15 minutes.",
+  "ownerSms": "+15555550100",
+  "voice": "Polly.Joanna-Neural"
+}
